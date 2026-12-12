@@ -2107,9 +2107,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ========================================================================
-anyhow 1.0.104
+anyhow 1.0.105
 License: MIT OR Apache-2.0
-Source: https://crates.io/crates/anyhow/1.0.104
+Source: https://crates.io/crates/anyhow/1.0.105
 
 --- LICENSE-APACHE ---
                               Apache License
@@ -7918,9 +7918,9 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ========================================================================
-ctrlc 3.5.2
-License: MIT/Apache-2.0
-Source: https://crates.io/crates/ctrlc/3.5.2
+ctrlc 3.5.4
+License: MIT OR Apache-2.0
+Source: https://crates.io/crates/ctrlc/3.5.4
 
 --- LICENSE-APACHE ---
                               Apache License
@@ -11361,9 +11361,9 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ========================================================================
-flate2 1.1.10
+flate2 1.1.11
 License: MIT OR Apache-2.0
-Source: https://crates.io/crates/flate2/1.1.10
+Source: https://crates.io/crates/flate2/1.1.11
 
 --- LICENSE-APACHE ---
                               Apache License
@@ -21375,9 +21375,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ========================================================================
-lzma-rust2 0.23.0
+lzma-rust2 0.26.1
 License: Apache-2.0
-Source: https://crates.io/crates/lzma-rust2/0.23.0
+Source: https://crates.io/crates/lzma-rust2/0.26.1
 
 --- LICENSE ---
                                  Apache License
@@ -30421,9 +30421,9 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ========================================================================
-serde 1.0.229
+serde 1.0.230
 License: MIT OR Apache-2.0
-Source: https://crates.io/crates/serde/1.0.229
+Source: https://crates.io/crates/serde/1.0.230
 
 --- LICENSE-APACHE ---
                               Apache License
@@ -30629,9 +30629,9 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ========================================================================
-serde_core 1.0.229
+serde_core 1.0.230
 License: MIT OR Apache-2.0
-Source: https://crates.io/crates/serde_core/1.0.229
+Source: https://crates.io/crates/serde_core/1.0.230
 
 --- LICENSE-APACHE ---
                               Apache License
@@ -30837,9 +30837,9 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ========================================================================
-serde_derive 1.0.229
+serde_derive 1.0.230
 License: MIT OR Apache-2.0
-Source: https://crates.io/crates/serde_derive/1.0.229
+Source: https://crates.io/crates/serde_derive/1.0.230
 
 --- LICENSE-APACHE ---
                               Apache License
@@ -31482,9 +31482,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ========================================================================
-sevenz-rust2 0.24.1
+sevenz-rust2 0.27.0
 License: Apache-2.0
-Source: https://crates.io/crates/sevenz-rust2/0.24.1
+Source: https://crates.io/crates/sevenz-rust2/0.27.0
 
 --- LICENSE ---
                                  Apache License
