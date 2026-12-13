@@ -38,6 +38,7 @@ On Linux, use the same commands and `./target/release/wifi-wordlists` as the exe
 On Windows, prefer `wslc` for isolated Linux validation; use native tools for Windows.
 See [contributing](CONTRIBUTING.md) for all local checks.
 
+For an authorized release, push a new `vX.Y.Z` tag. GitHub Actions runs CI and publishes the release.
 Releases include Windows/Linux archives with documentation and provenance. The
 same Linux executable and `catalog.toml` are also published separately with
 SHA-256 checksums for the deployment role; direct installs must supply both.
