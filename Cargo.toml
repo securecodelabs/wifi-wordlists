@@ -5,7 +5,7 @@ edition = "2024"
 rust-version = "1.93"
 description = "Wordlist library, resumable downloads and explicit dictionary preparation"
 license = "Apache-2.0"
-repository = "https://github.com/securecodelabs/wifi-wordlists-public"
+repository = "https://github.com/securecodelabs/wifi-wordlists"
 
 [dependencies]
 anyhow = "1"
