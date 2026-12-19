@@ -1,6 +1,6 @@
 # wifi-wordlists
 
-Version **0.10.2**. See the [matched v2 releases, examples and upgrade procedure](docs/v2-release.md).
+Version **0.10.3**. See the [matched v2 releases, examples and upgrade procedure](docs/v2-release.md).
 
 Version **0.10.2** prevents concurrent exports from mixing words and manifests,
 including exports from separate library directories. Contending commands fail
