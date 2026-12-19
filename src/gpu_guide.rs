@@ -67,9 +67,9 @@ fn discover(config: &Path, app: &Path) -> PathBuf {
         .filter_map(Path::parent)
         .map(|parent| {
             parent.join(if cfg!(windows) {
-                "wifi-gpu-public/build/wifi-gpu.exe"
+                "wifi-gpu/build/wifi-gpu.exe"
             } else {
-                "wifi-gpu-public/build/wifi-gpu"
+                "wifi-gpu/build/wifi-gpu"
             })
         })
         .chain(app.parent().map(|dir| {
@@ -87,9 +87,9 @@ fn discover(config: &Path, app: &Path) -> PathBuf {
         .or_else(|| candidates.into_iter().next())
         .unwrap_or_else(|| {
             PathBuf::from(if cfg!(windows) {
-                "wifi-gpu-public/build/wifi-gpu.exe"
+                "wifi-gpu/build/wifi-gpu.exe"
             } else {
-                "wifi-gpu-public/build/wifi-gpu"
+                "wifi-gpu/build/wifi-gpu"
             })
         })
 }
@@ -337,9 +337,9 @@ mod tests {
     fn executable_discovery_uses_sibling_projects_and_release_bundle_ancestors() {
         let tmp = tempfile::tempdir().unwrap();
         let expected = tmp.path().join(if cfg!(windows) {
-            "wifi-gpu-public/build/wifi-gpu.exe"
+            "wifi-gpu/build/wifi-gpu.exe"
         } else {
-            "wifi-gpu-public/build/wifi-gpu"
+            "wifi-gpu/build/wifi-gpu"
         });
         std::fs::create_dir_all(expected.parent().unwrap()).unwrap();
         std::fs::write(&expected, b"not executed").unwrap();

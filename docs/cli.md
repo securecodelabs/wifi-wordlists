@@ -125,7 +125,7 @@ The **Use with wifi-gpu...** action in the console menu and `wifi-gpu` CLI use t
 .\wifi-wordlists.exe wifi-gpu --id probable-wpa-top204k --executable 'D:\Tools\wifi-gpu\wifi-gpu.exe'
 ```
 
-`--hashes` and `--executable` accept paths relative to the current directory. Without `--hashes`, the guide explicitly asks you to replace a placeholder. Executable discovery checks the sibling `wifi-gpu-public/build/wifi-gpu.exe` next to the selected catalog's project and the running app's project; `--executable` overrides it. Keep the executable's `kernels` directory beside it. Missing executables are reported in the guide, and missing ready files produce preparation instructions without a recovery command. Invalid file indices fail. No downloads or recovery jobs are started by this action.
+`--hashes` and `--executable` accept paths relative to the current directory. Without `--hashes`, the guide explicitly asks you to replace a placeholder. Executable discovery checks the sibling `wifi-gpu/build/wifi-gpu.exe` next to the selected catalog's project and the running app's project; `--executable` overrides it. Keep the executable's `kernels` directory beside it. Missing executables are reported in the guide, and missing ready files produce preparation instructions without a recovery command. Invalid file indices fail. No downloads or recovery jobs are started by this action.
 
 JSON contains `guide` (ID/name, executable path and availability, capture path/placeholder flag, sorted `files`), the selected one-based `file_index`, and complete guide `text`. New runs use per-entry/per-file result and session names in the PowerShell working directory. Choose fresh output names for another capture. Resume keeps the original inputs and output path. The guide provides Vulkan, OpenCL and CPU options and explains recovery exit codes.
 
@@ -134,7 +134,7 @@ The manager exposes file paths; it does not launch recovery automatically. For a
 ```powershell
 $result = .\wifi-wordlists.exe paths --id probable-wpa-top204k --ready-files --json | ConvertFrom-Json
 if ($LASTEXITCODE -ne 0 -or $result.files.Count -ne 1) { throw 'Select one ready wordlist file first' }
-& ..\wifi-gpu-public\build\wifi-gpu.exe recover --mode wordlist --hashes '.\capture.hc22000' --wordlist $result.files[0]
+& ..\wifi-gpu\build\wifi-gpu.exe recover --mode wordlist --hashes '.\capture.hc22000' --wordlist $result.files[0]
 ```
 
 Multi-file archives return all ready files. Choose the intended text wordlist; archive contents are preserved without automatic filtering or deduplication.
